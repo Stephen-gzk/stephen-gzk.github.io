@@ -200,12 +200,24 @@ Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangw
 
 # 💼 Internships
 
-<div class="internship-list" markdown="1">
-
-- <img class="internship-icon" src="https://www.google.com/s2/favicons?domain=www.tencent.com&amp;sz=64" width="24" height="24" alt=""> *2026.01 - Present* &ensp; **Research Intern**, [Tencent](https://www.tencent.com/en-us/) · Mentor [Jinlong Peng](https://pjl1995.github.io/)
-- <img class="internship-icon" src="https://www.google.com/s2/favicons?domain=www.shlab.org.cn&amp;sz=64" width="24" height="24" alt=""> *2024.10 - 2026.01*&ensp; **Research Intern**, [Shanghai AI Laboratory](https://www.shlab.org.cn/) · Mentor [Xuhong Wang](https://wangxuhongcn.github.io/)
-
-</div>
+<ul class="internship-list">
+  <li>
+    <span class="internship-brand tencent"><img src="images/tencent.svg" alt=""></span>
+    <div class="internship-details">
+      <strong><a href="https://www.tencent.com/en-us/">Tencent</a></strong>
+      <span class="internship-date">Jan 2026 – Present</span>
+      <span class="internship-role">Research Intern · Mentor <a href="https://pjl1995.github.io/">Jinlong Peng</a></span>
+    </div>
+  </li>
+  <li>
+    <span class="internship-brand shlab"><img src="images/shanghai-ai-lab.png" alt=""></span>
+    <div class="internship-details">
+      <strong><a href="https://www.shlab.org.cn/">Shanghai AI Laboratory</a></strong>
+      <span class="internship-date">Oct 2024 – Jan 2026</span>
+      <span class="internship-role">Research Intern · Mentor <a href="https://wangxuhongcn.github.io/">Xuhong Wang</a></span>
+    </div>
+  </li>
+</ul>
 
 # 📖 Educations
 

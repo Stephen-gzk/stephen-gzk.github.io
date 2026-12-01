@@ -223,15 +223,40 @@ h1:before, .anchor:before {
 }
 
 .internship-list {
-    ul { list-style: none; padding-left: 0; }
-    li { padding-left: 2.25rem; position: relative; }
-    .internship-icon {
-        position: absolute;
-        top: .1em;
-        left: 0;
-        width: 1.5rem;
-        height: 1.5rem;
-        object-fit: contain;
+    padding: 0;
+    margin-left: 0;
+    list-style: none;
+    li {
+        display: grid;
+        grid-template-columns: 7rem minmax(0, 1fr);
+        gap: 1.25rem;
+        align-items: center;
+        padding: .85rem 0;
+    }
+    li + li { border-top: 1px solid #e3e7eb; }
+    .internship-brand {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 4.25rem;
+        border-radius: .35rem;
+        background: #f3f6fb;
+        img { width: 82%; max-height: 85%; object-fit: contain; }
+        &.shlab { background: #193865; }
+    }
+    .internship-details {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: baseline;
+        gap: .25rem 1rem;
+        strong { font-size: 1.1em; }
+    }
+    .internship-date { color: #535e69; font-size: .9em; }
+    .internship-role { grid-column: 1 / -1; }
+    @media (max-width: 42em) {
+        li { grid-template-columns: 5rem minmax(0, 1fr); gap: .8rem; }
+        .internship-brand { height: 3.5rem; }
+        .internship-details { grid-template-columns: 1fr; }
     }
 }
 
