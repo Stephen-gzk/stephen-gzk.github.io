@@ -212,3 +212,29 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.news-scroll {
+    max-height: 13rem;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    padding-right: .75rem;
+    ul { margin: 0; }
+    &:focus-visible { outline: 2px solid #355383; }
+}
+
+.internship-list {
+    ul { list-style: none; padding-left: 0; }
+    li { padding-left: 2.25rem; position: relative; }
+    .internship-icon {
+        position: absolute;
+        top: .1em;
+        left: 0;
+        width: 1.5rem;
+        height: 1.5rem;
+        object-fit: contain;
+    }
+}
+
+@media print {
+    .news-scroll { max-height: none; overflow: visible; }
+}

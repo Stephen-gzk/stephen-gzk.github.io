@@ -26,6 +26,8 @@ My research interest mainly includes **Multimodal Large Language Models (MLLMs)*
 
 # 🔥 News
 
+<div class="news-scroll" role="region" aria-label="News" tabindex="0" markdown="1">
+
 - *2026.12* &ensp; [Watch-Think-Interact (WTI)](https://arxiv.org/abs/2609.37035) has been accepted to **AAAI 2027**! 🎉
 - *2026.10* &ensp; [LookWise](https://arxiv.org/abs/2603.00171) is accepted by **IEEE TCSVT**! 🎉
 - *2026.09* &ensp; I am honored to receive the **China National Scholarship** (Top 0.2%)! 🎉
@@ -41,6 +43,7 @@ My research interest mainly includes **Multimodal Large Language Models (MLLMs)*
 - *2023.07* &ensp; [PSGM](https://link.springer.com/chapter/10.1007/978-3-031-44192-9_30) is accepted by ICANN2023! 🎉
 - *2020.09* &ensp; I start my B.Eng. journey at [Xiamen University](https://en.xmu.edu.cn/)! 👨‍🎓
 
+</div>
 
 # 📝 Publications
 
@@ -197,9 +200,12 @@ Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangw
 
 # 💼 Internships
 
-- *2026.01 - Present* &ensp; **Research Intern**, [Tencent](https://www.tencent.com/en-us/) · Mentor [Jinlong Peng](https://pjl1995.github.io/)
-- *2024.10 - 2026.01*&ensp; **Research Intern**, [Shanghai AI Laboratory](https://www.shlab.org.cn/) · Mentor [Xuhong Wang](https://wangxuhongcn.github.io/) 
+<div class="internship-list" markdown="1">
 
+- <img class="internship-icon" src="https://www.google.com/s2/favicons?domain=www.tencent.com&amp;sz=64" width="24" height="24" alt=""> *2026.01 - Present* &ensp; **Research Intern**, [Tencent](https://www.tencent.com/en-us/) · Mentor [Jinlong Peng](https://pjl1995.github.io/)
+- <img class="internship-icon" src="https://www.google.com/s2/favicons?domain=www.shlab.org.cn&amp;sz=64" width="24" height="24" alt=""> *2024.10 - 2026.01*&ensp; **Research Intern**, [Shanghai AI Laboratory](https://www.shlab.org.cn/) · Mentor [Xuhong Wang](https://wangxuhongcn.github.io/)
+
+</div>
 
 # 📖 Educations
 
