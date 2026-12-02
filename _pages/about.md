@@ -221,9 +221,25 @@ Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangw
 
 # 📖 Educations
 
-- *2024.09 - Present* &ensp; **M.S. in Computer Science and Technology**, [East China Normal University (ECNU)](https://english.ecnu.edu.cn/), Shanghai, China
-- *2020.09 - 2024.06* &ensp; **B.Eng. in Software Engineering (卓越班)**, [Xiamen University (XMU)](https://en.xmu.edu.cn/), Xiamen, China · GPA: 3.678/4.00 (Rank: 14/136)
-
+<ul class="internship-list">
+  <li>
+    <span class="internship-brand"><img src="images/ecnu.svg" alt=""></span>
+    <div class="internship-details">
+      <strong><a href="https://english.ecnu.edu.cn/">East China Normal University (ECNU)</a></strong>
+      <span class="internship-date">Sep 2024 – Present</span>
+      <span class="internship-role">M.S. in Computer Science and Technology · Shanghai, China</span>
+    </div>
+  </li>
+  <li>
+    <span class="internship-brand"><img src="images/xmu.svg" alt=""></span>
+    <div class="internship-details">
+      <strong><a href="https://en.xmu.edu.cn/">Xiamen University (XMU)</a></strong>
+      <span class="internship-date">Sep 2020 – Jun 2024</span>
+      <span class="internship-role">B.Eng. in Software Engineering (卓越班) · Xiamen, China</span>
+      <span class="internship-role">GPA: 3.678/4.00 (Rank: 14/136)</span>
+    </div>
+  </li>
+</ul>
 
 # 🏅 Selected Awards
 
@@ -233,9 +249,3 @@ Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangw
 - *2020 - 2024* &ensp; First-Class Academic Excellence Scholarship, Xiamen University (Twice)
 - *2022.09* &ensp; Academic Innovation Scholarship, Xiamen University
 - *2020 - 2024* &ensp; Outstanding Communist Youth League Member, Xiamen University (Three Times)
-
-
-# 💻 Skills
-
-- **Programming & Frameworks**: Python, C/C++, and PyTorch, with hands-on experience in model training, evaluation, and engineering implementation.
-- **Multimodal Models**: Supervised fine-tuning and RL fine-tuning (e.g., GRPO) of VLMs/MLLMs, with research experience in multi-image understanding, video understanding, and embodied AI.
