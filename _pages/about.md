@@ -58,9 +58,9 @@ My research interest mainly includes **Multimodal Large Language Models (MLLMs)*
 
 ***International Conference on Learning Representations (ICLR) 2026***
 
-[[Paper]](https://arxiv.org/abs/2602.18884) [[Code]](https://github.com/Stephen-gzk/TPRU)
+TPRU trains multimodal models to order shuffled frames, predict what happens next, and recall what happened before.
 
-*We build TPRU, a large-scale high-quality dataset for temporal and procedural understanding with three complementary tasks (temporal reordering, next-frame prediction, and previous-frame recall), and fine-tune Qwen2.5-VL (3B/7B/32B) with GRPO-based reinforcement learning. TPRU-7B achieves significant gains on public multi-image benchmarks such as MUIRBench and LEGO-Puzzles, boosting TPRU-Test accuracy from 50.33% to 75.70%.*
+[[Paper]](https://arxiv.org/abs/2602.18884) [[Code]](https://github.com/Stephen-gzk/TPRU)
 
 </div>
 </div>
@@ -76,9 +76,9 @@ My research interest mainly includes **Multimodal Large Language Models (MLLMs)*
 
 ***Conference on Empirical Methods in Natural Language Processing (EMNLP) 2026***
 
-[[Paper]](https://arxiv.org/abs/2607.02927) [[Code]](https://github.com/Stephen-gzk/VideoSearcher)
+VideoSearcher inspects individual frames and searches the web to answer video questions that require outside knowledge.
 
-*We propose VideoSearcher, a closed-loop multi-tool agent framework for Video Deep Research, which unifies key-frame localization, local zoom-in, image search, and web search for video clue grounding, open-web retrieval, and evidence integration. We further develop a video-centric training data pipeline and BiSPO, a dual-branch sequence-level RL algorithm that decouples answer-accuracy optimization from tool-use behavior optimization. VideoSearcher-8B reaches an average score of 57.66% on 8 search-oriented benchmarks, outperforming the Qwen3-VL-8B agentic baseline by 15.71% on average.*
+[[Paper]](https://arxiv.org/abs/2607.02927) [[Code]](https://github.com/Stephen-gzk/VideoSearcher)
 
 </div>
 </div>
@@ -94,9 +94,9 @@ Sen Wang, Bangwei Liu, **Zhenkun Gao**, Lizhuang Ma, Xuhong Wang, Yuan Xie, Xin 
 
 ***IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026***
 
-[[Paper]](https://arxiv.org/abs/2601.10744) [[Code]](https://github.com/wangsen99/LMEE)
+MemoryExplorer trains embodied agents to use memories of earlier observations when deciding where to explore next.
 
-*We develop MemoryExplorer, a multimodal LLM-based embodied exploration framework targeting memory maintenance, environment exploration, and decision planning in long-horizon complex tasks. The model is trained with GRPO-based reinforcement learning to actively leverage long-term memory, unifying cognition, memory, and decision-making of embodied agents. I mainly contributed to building the core evaluation pipeline and writing the experimental sections.*
+[[Paper]](https://arxiv.org/abs/2601.10744) [[Code]](https://github.com/wangsen99/LMEE)
 
 </div>
 </div>
@@ -112,9 +112,9 @@ Bangyan Li\*, Wenxuan Huang\*, **Zhenkun Gao\***, Yeqiang Wang, Yunhang Shen, Ji
 
 ***Findings of the Association for Computational Linguistics: EMNLP 2026***
 
-[[Paper]](https://arxiv.org/abs/2503.07487)
+LLaVA-RadZ aligns radiology images with medical concepts so a model can recognize diseases without labeled examples of the target conditions.
 
-*We propose LLaVA-RadZ, a simple yet effective framework for zero-shot medical disease recognition that fully exploits existing MLLM features. We design an end-to-end Decoding-Side Feature Alignment Training (DFAT) strategy that leverages the MLLM decoder architecture with modality-specific tokens, and a Domain Knowledge Anchoring Module (DKAM) that taps into the intrinsic medical knowledge of large models to mitigate the category semantic gap in image-text alignment. LLaVA-RadZ significantly outperforms traditional MLLMs in zero-shot disease recognition and achieves performance comparable to well-established, highly-optimized CLIP-based approaches.*
+[[Paper]](https://arxiv.org/abs/2503.07487)
 
 </div>
 </div>
@@ -130,9 +130,9 @@ Yuxiang Shen\*, Hailong Huang\*, **Zhenkun Gao\***, Xueheng Li, Man Zhou, Chengj
 
 ***IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2026***
 
-[[Paper]](https://arxiv.org/abs/2603.00171) [[Code]](https://github.com/Xiaoxiang100/LookWise)
+LookWise uses model confidence to decide when to zoom in and the question to guide where to look.
 
-*We propose LookWise, a training-free framework for adaptive fine-grained visual reasoning. A confidence-based module decides when additional visual evidence is needed, while semantic-guided localization determines where to inspect, reducing redundant cropping and improving target grounding. LookWise improves accuracy on fine-grained and high-resolution visual reasoning benchmarks across MLLM backbones, while achieving approximately 4× faster inference than the search-based method ZoomEye.*
+[[Paper]](https://arxiv.org/abs/2603.00171) [[Code]](https://github.com/Xiaoxiang100/LookWise)
 
 </div>
 </div>
@@ -148,9 +148,9 @@ Ziheng Huang\*, Yicheng Bao\*, Xueheng Li\*, **Zhenkun Gao\***, Bangwei Liu\*, K
 
 ***AAAI Conference on Artificial Intelligence (AAAI), 2027***
 
-[[Paper]](https://arxiv.org/abs/2609.37035)
+Watch-Think-Interact trains video agents to decide when to answer, wait for more evidence, or revisit an earlier moment.
 
-*We propose Watch-Think-Interact (WTI), a closed-loop framework for long-horizon multi-turn streaming video reasoning that combines compact time-indexed memory with selective visual recall. The agent learns when to answer, wait for future evidence, or revisit an observed video interval. We construct WTI-82K with 82,335 timed questions across 4,812 interaction trajectories and introduce Stream-GDPO to optimize outcome, format, recall, and memory rewards over complete multi-turn rollouts. WTI achieves 83.3% on StreamingBench and 73.6% on OVO-Bench, setting a new open-source state of the art.*
+[[Paper]](https://arxiv.org/abs/2609.37035)
 
 </div>
 </div>
@@ -166,9 +166,9 @@ Xin Tan, Bangwei Liu, Yicheng Bao, Qijian Tian, **Zhenkun Gao**, Xiongbin Wu, Zh
 
 ***Position Paper***
 
-[[Paper]](https://openreview.net/pdf?id=Eu6Yt21Alv) [[News]](https://mp.weixin.qq.com/s/CgBf-ZvMgfsWOrFlGKPZ8g)
+We identify safety risks at each stage of embodied decision-making and propose five levels of maturity for assessing how agents anticipate them.
 
-*A position paper on safe and trustworthy Embodied AI (EAI). We deconstruct the workflow of embodied agents into four core stages — instruction understanding, environmental perception, behavior planning, and physical interaction — systematically review the safety and trustworthiness challenges at each stage, and propose a five-level maturity roadmap towards proactive, intrinsically safe EAI systems.*
+[[Paper]](https://openreview.net/pdf?id=Eu6Yt21Alv) [[News]](https://mp.weixin.qq.com/s/CgBf-ZvMgfsWOrFlGKPZ8g)
 
 </div>
 </div>
@@ -185,9 +185,9 @@ Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangw
 
 ***arXiv Preprint, 2026***
 
-[[Paper]](https://arxiv.org/abs/2609.32763)
+Mandela-Bench shows that multimodal models often describe familiar images from memory even after a recognizable object has been removed.
 
-*We introduce Mandela-Bench to evaluate whether multimodal models can use world knowledge to verify edits to familiar canonical images. The benchmark contains 1,359 knowledge-only forgeries, 148 anchor-free edited controls, and 474 untouched originals, evaluating both forgery detection and fact-grounded explanations. Across 36 models, we find that recognition can bias verification toward remembered images: models still name removed public figures in up to 72.7% of responses, and only one model provides knowledge-grounded detection on at least half of the forged images under explicit verification prompts.*
+[[Paper]](https://arxiv.org/abs/2609.32763)
 
 </div>
 </div>
@@ -223,15 +223,16 @@ Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangw
 
 <ul class="internship-list">
   <li>
-    <span class="internship-brand"><img src="images/ecnu.svg" alt=""></span>
+    <span class="internship-brand university-crest"><img src="images/ecnu.svg" alt=""></span>
     <div class="internship-details">
       <strong><a href="https://english.ecnu.edu.cn/">East China Normal University (ECNU)</a></strong>
       <span class="internship-date">Sep 2024 – Present</span>
       <span class="internship-role">M.S. in Computer Science and Technology · Shanghai, China</span>
+      <span class="internship-role">Advisor · <a href="https://faculty.ecnu.edu.cn/_s16/xy2_11342/main.psp">Prof. Yuan Xie</a></span>
     </div>
   </li>
   <li>
-    <span class="internship-brand"><img src="images/xmu.svg" alt=""></span>
+    <span class="internship-brand university-crest"><img src="images/xmu.svg" alt=""></span>
     <div class="internship-details">
       <strong><a href="https://en.xmu.edu.cn/">Xiamen University (XMU)</a></strong>
       <span class="internship-date">Sep 2020 – Jun 2024</span>
