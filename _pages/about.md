@@ -55,7 +55,7 @@ My research interest mainly includes **Multimodal Large Language Models (MLLMs)*
 
 [**VideoSeeker: Empowering Cross-Video Understanding via Multi-Turn Evidence-Seeking Agentic Reasoning**](https://openreview.net/forum?id=sgGxNSI0Qj)
 
-**Zhenkun Gao**, Yicheng Bao, Xueheng Li, Yuxiang Shen, Rong Wu, Mingqian Yang, Bangwei Liu, Xiahui Guo, Zhenyun Yin, Chengjun Xie, Xuanhua He, Xin Tan, Yuan Xie
+**Zhenkun Gao\***, Yicheng Bao\*, Xueheng Li, Yuxiang Shen, Rong Wu, Mingqian Yang, Bangwei Liu, Xiahui Guo, Zhenyun Yin, Chengjun Xie, Xuanhua He, Xin Tan, Yuan Xie
 
 ***International Conference on Learning Representations (ICLR) 2027***
 
@@ -91,7 +91,7 @@ Mandela-Bench shows that multimodal models often describe familiar images from m
 
 [**BAPO: Behavior-Aware Policy Optimization for Fine-Grained Credit Assignment in Long-Horizon Agents**](https://openreview.net/forum?id=rkpwMfjTvb)
 
-Yihe Liu, **Zhenkun Gao**, Yihong Huang, Yicheng Bao, Xiyue Shang, Xianming Hu, Jiahao Xiong, Kai Zhang
+Yihe Liu\*, **Zhenkun Gao\***, Yihong Huang, Yicheng Bao, Xiyue Shang, Xianming Hu, Jiahao Xiong, Kai Zhang
 
 ***International Conference on Learning Representations (ICLR) 2027***
 
