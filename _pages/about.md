@@ -106,7 +106,7 @@ BAPO tracks changes in how agents use tools to identify and reward the steps tha
 
 ---
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img class='paper-image-with-margin' src='images/tpru.png' alt="tpru" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="compact-figure"><div class="badge">ICLR 2026</div><img style="aspect-ratio: 1200 / 855" src='images/tpru.png' alt="tpru" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**TPRU: Advancing Temporal and Procedural Understanding in Large Multimodal Models**](https://arxiv.org/abs/2602.18884)
@@ -124,7 +124,7 @@ TPRU trains multimodal models to order shuffled frames, predict what happens nex
 
 ---
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img class='paper-image-with-margin' src='images/videosearcher.png' alt="videosearcher" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div class="compact-figure"><div class="badge">EMNLP 2026</div><img style="aspect-ratio: 1200 / 955" src='images/videosearcher.png' alt="videosearcher" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**VideoSearcher: Empowering Video Deep Research with Multi-Tool Agentic Reasoning via Reinforcement Learning**](https://arxiv.org/abs/2607.02927)

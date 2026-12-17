@@ -67,6 +67,25 @@
             box-shadow: 3px 3px 6px #888;
             object-fit: cover;
         }
+        // These two source images have a wide blank band above the diagram.
+        .compact-figure {
+            width: 200px;
+            max-width: 100%;
+            background: white;
+            box-shadow: 3px 3px 6px #888;
+            .badge {
+                position: relative;
+                display: table;
+                margin-top: .2em;
+            }
+            img {
+                display: block;
+                height: auto;
+                padding-top: 0;
+                object-position: bottom;
+                box-shadow: none;
+            }
+        }
         // Older figures already include enough white space above their content.
         img.paper-image-with-margin {
             padding-top: 0;
