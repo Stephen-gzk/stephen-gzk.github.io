@@ -28,6 +28,7 @@ My research interest mainly includes **Multimodal Large Language Models (MLLMs)*
 
 <div class="news-scroll" role="region" aria-label="News" tabindex="0" markdown="1">
 
+- *2026.12* &ensp; Three papers have been accepted to **ICLR 2027** — [VideoSeeker](https://openreview.net/forum?id=sgGxNSI0Qj), [Mandela-Bench](https://openreview.net/forum?id=C730NvcGml), and [BAPO](https://openreview.net/forum?id=rkpwMfjTvb)! 🎉
 - *2026.12* &ensp; [Watch-Think-Interact (WTI)](https://arxiv.org/abs/2609.37035) has been accepted to **AAAI 2027**! 🎉
 - *2026.10* &ensp; [LookWise](https://arxiv.org/abs/2603.00171) is accepted by **IEEE TCSVT**! 🎉
 - *2026.09* &ensp; I am honored to receive the **China National Scholarship** (Top 0.2%)! 🎉
@@ -48,6 +49,60 @@ My research interest mainly includes **Multimodal Large Language Models (MLLMs)*
 # 📝 Publications
 
 *(\* Equal Contribution)*
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/videoseeker.png' alt="VideoSeeker framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**VideoSeeker: Empowering Cross-Video Understanding via Multi-Turn Evidence-Seeking Agentic Reasoning**](https://openreview.net/forum?id=sgGxNSI0Qj)
+
+**Zhenkun Gao**, Yicheng Bao, Xueheng Li, Yuxiang Shen, Rong Wu, Mingqian Yang, Bangwei Liu, Xiahui Guo, Zhenyun Yin, Chengjun Xie, Xuanhua He, Xin Tan, Yuan Xie
+
+***International Conference on Learning Representations (ICLR) 2027***
+
+VideoSeeker replays and compares relevant clips across multiple videos, keeping track of evidence as it answers a question.
+
+[[Paper]](https://openreview.net/pdf?id=sgGxNSI0Qj) [[OpenReview]](https://openreview.net/forum?id=sgGxNSI0Qj)
+
+</div>
+</div>
+
+---
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/mandela_bench.png' alt="Mandela-Bench: recognizing edited canonical images" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**Mandela-Bench: Multimodal Models Remember Canonical Images Instead of Seeing Them**](https://arxiv.org/abs/2609.32763)
+
+Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangwei Liu, Mingang Chen, Lijun Li, Xuhong Wang, Xin Tan
+
+***International Conference on Learning Representations (ICLR) 2027***
+
+Mandela-Bench shows that multimodal models often describe familiar images from memory even after a recognizable object has been removed.
+
+[[Paper]](https://arxiv.org/abs/2609.32763) [[OpenReview]](https://openreview.net/forum?id=C730NvcGml)
+
+</div>
+</div>
+
+---
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/bapo.png' alt="BAPO framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**BAPO: Behavior-Aware Policy Optimization for Fine-Grained Credit Assignment in Long-Horizon Agents**](https://openreview.net/forum?id=rkpwMfjTvb)
+
+Yihe Liu, **Zhenkun Gao**, Yihong Huang, Yicheng Bao, Xiyue Shang, Xianming Hu, Jiahao Xiong, Kai Zhang
+
+***International Conference on Learning Representations (ICLR) 2027***
+
+BAPO tracks changes in how agents use tools to identify and reward the steps that contribute most to success on long tasks.
+
+[[Paper]](https://openreview.net/pdf?id=rkpwMfjTvb) [[OpenReview]](https://openreview.net/forum?id=rkpwMfjTvb)
+
+</div>
+</div>
+
+---
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img class='paper-image-with-margin' src='images/tpru.png' alt="tpru" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -169,25 +224,6 @@ Xin Tan, Bangwei Liu, Yicheng Bao, Qijian Tian, **Zhenkun Gao**, Xiongbin Wu, Zh
 We identify safety risks at each stage of embodied decision-making and propose five levels of maturity for assessing how agents anticipate them.
 
 [[Paper]](https://openreview.net/pdf?id=Eu6Yt21Alv) [[News]](https://mp.weixin.qq.com/s/CgBf-ZvMgfsWOrFlGKPZ8g)
-
-</div>
-</div>
-
-
----
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/mandela_bench.png' alt="Mandela-Bench: recognizing edited canonical images" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**Mandela-Bench: Multimodal Models Remember Canonical Images Instead of Seeing Them**](https://arxiv.org/abs/2609.32763)
-
-Yicheng Bao\*, **Zhenkun Gao\***, Xiahui Guo\*, Mingqian Yang, Xueheng Li, Bangwei Liu, Mingang Chen, Lijun Li, Xuhong Wang, Xin Tan
-
-***arXiv Preprint, 2026***
-
-Mandela-Bench shows that multimodal models often describe familiar images from memory even after a recognizable object has been removed.
-
-[[Paper]](https://arxiv.org/abs/2609.32763)
 
 </div>
 </div>
